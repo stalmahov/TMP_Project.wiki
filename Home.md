@@ -20,7 +20,7 @@
 
 Диаграмма UseCase
 
-![](https://github.com/Erisuuuuu/TMP_Project/blob/main/
+![](https://github.com/Erisuuuuu/TMP_Project/blob/main/UseCase.drawio.png)
 
 ## Roadmap
 ### 24.02-02.03  
