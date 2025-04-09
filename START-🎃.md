@@ -11,8 +11,10 @@
 
 ## Документация
 [Диаграмма классов сервера]()
+
 [Диаграмма классов клиента]()
-[Диаграмма UseCase](https://github.com/Erisuuuuu/TMP_Project/blob/main/UseCase.drawio.png)
+
+Диаграмма UseCase
 ![](https://github.com/Erisuuuuu/TMP_Project/blob/main/UseCase.drawio.png)
 
 ## Roadmap
