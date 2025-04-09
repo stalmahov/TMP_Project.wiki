@@ -12,7 +12,8 @@
 ## Документация
 [Диаграмма классов сервера]()
 [Диаграмма классов клиента]()
-[Диаграмма UseCase]()![](UseCase.drawio.png)
+[Диаграмма UseCase](https://github.com/Erisuuuuu/TMP_Project/blob/main/UseCase.drawio.png)
+![](https://github.com/Erisuuuuu/TMP_Project/blob/main/UseCase.drawio.png
 
 ## Roadmap
 ### 24.02-02.03  
