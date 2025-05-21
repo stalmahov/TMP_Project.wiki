@@ -10,17 +10,14 @@
 - [Тихонкова **Анастасия**](https://github.com/stasia134)
 
 ## Документация
-Диаграмма классов сервера
 
-![](https://github.com/Erisuuuuu/TMP_Project/blob/main/)
+Диаграмма классов 
 
-Диаграмма классов клиента
-
-![](https://github.com/Erisuuuuu/TMP_Project/blob/main/U)
+![](https://github.com/Erisuuuuu/TMP_Project/blob/main/Диаграмма%20классов1.png)
 
 Диаграмма UseCase
 
-![](https://github.com/Erisuuuuu/TMP_Project/blob/main/diagrams/UseCase.drawio.png)
+![](https://github.com/Erisuuuuu/TMP_Project/blob/main/UseCase.png)
 
 ## Тестирование
 [Test-plan](https://docs.google.com/spreadsheets/d/1Oimusf5yWCnkh1yWCDQ5EXLUcPTRK-L6/edit?gid=736082070#gid=736082070)
@@ -52,3 +49,4 @@ UseCase диаграмма - Казакова
 Рабочее приложение(Решение) - Тихонкова
 ### 19.05-26.05
 Тестирование - Стальмахов
+Диаграммы - Казакова
