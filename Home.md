@@ -11,6 +11,8 @@
 
 ## Документация
 
+Файлы диаграммы UseCase и диаграммы классов размещены в папке [Diagrams](TMP_Project/Diagrams/).
+
 Диаграмма классов 
 
 ![](https://github.com/Erisuuuuu/TMP_Project/blob/main/Diagrams/Диаграмма%20классов.png)
