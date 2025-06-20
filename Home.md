@@ -13,11 +13,12 @@
 
 Диаграмма классов 
 
-![](https://github.com/Erisuuuuu/TMP_Project/blob/main/Диаграмма%20классов1.png)
+![](https://github.com/Erisuuuuu/TMP_Project/blob/main/Diagrams/Диаграмма%20классов.png)
+
 
 Диаграмма UseCase
 
-![](https://github.com/Erisuuuuu/TMP_Project/blob/main/UseCase.png)
+![](https://github.com/Erisuuuuu/TMP_Project/blob/main/Diagrams/UseCase.png)
 
 ## Тестирование
 [Test-plan](https://docs.google.com/spreadsheets/d/1Oimusf5yWCnkh1yWCDQ5EXLUcPTRK-L6/edit?gid=736082070#gid=736082070)
