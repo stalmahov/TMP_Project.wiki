@@ -11,16 +11,16 @@
 
 ## Документация
 
-Диаграмма классов 
+**Диаграмма классов**
 
 ![](https://github.com/Erisuuuuu/TMP_Project/blob/main/Diagrams/Диаграмма%20классов.png)
 
 
-Диаграмма UseCase
+**Диаграмма UseCase**
 
 ![](https://github.com/Erisuuuuu/TMP_Project/blob/main/Diagrams/UseCase.png)
 
-Doxygen:
+**Doxygen:**
 
 Клиент: https://dianakwkdj.github.io/The_client_The_Gauss_method/
 
