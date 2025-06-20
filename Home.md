@@ -11,8 +11,6 @@
 
 ## Документация
 
-Файлы диаграммы UseCase и диаграммы классов размещены в папке [Diagrams](Diagrams).
-
 Диаграмма классов 
 
 ![](https://github.com/Erisuuuuu/TMP_Project/blob/main/Diagrams/Диаграмма%20классов.png)
@@ -21,6 +19,12 @@
 Диаграмма UseCase
 
 ![](https://github.com/Erisuuuuu/TMP_Project/blob/main/Diagrams/UseCase.png)
+
+Doxygen:
+
+Клиент: https://dianakwkdj.github.io/The_client_The_Gauss_method/
+
+Сервер: https://dianakwkdj.github.io/The_server_The_Gauss_method/
 
 ## Тестирование
 [Test-plan](https://docs.google.com/spreadsheets/d/1Oimusf5yWCnkh1yWCDQ5EXLUcPTRK-L6/edit?gid=736082070#gid=736082070)
