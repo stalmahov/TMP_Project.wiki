@@ -28,6 +28,7 @@
 
 ## Тестирование
 [Test-plan](https://docs.google.com/spreadsheets/d/1Oimusf5yWCnkh1yWCDQ5EXLUcPTRK-L6/edit?gid=736082070#gid=736082070)
+Минеева Анастасия - [Unit -тест](), который проверяет, что метод NetworkClient::instance() всегда возвращает один и тот же объект, обеспечивая единственность экземпляра (Singleton).
 
 
 
