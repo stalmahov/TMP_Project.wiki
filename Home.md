@@ -7,7 +7,7 @@
 - [Казакова Диана](https://github.com/dianakwkdj)
 - [Минеева **Анастасия**](https://github.com/milesn-create )
 - [Антипова **Анастасия**](https://github.com/anastasiaantipovamax)
-- [Тихонкова **Анастасия**](https://github.com/stasia134)
+- [Тихонкова **Анастасия**](https://github.com/hellostacia)
 
 ## Документация
 
